@@ -7,3 +7,7 @@ Here's our team's Git SOP:
 ## Open a Pull Request
 
 ## Update the Team
+
+---
+Bonus links:
+- https://rogerdudler.github.io/git-guide/
